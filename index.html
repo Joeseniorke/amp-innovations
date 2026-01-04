@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMP Innovations Ltd</title>
+  <meta name="description" content="AMP Innovations Ltd – Technology, Electrical & Digital Solutions" />
+  <style>
+    :root {
+      --primary: #0a3d62;
+      --secondary: #1e90ff;
+      --light: #f4f6f8;
+      --dark: #1f2933;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; opacity: 0.95; }
+
+    nav {
+      background: #062c46;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: var(--primary);
+    }
+
+    .about, .services, .contact, .owner {
+      background: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      background: var(--light);
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    .service h3 { margin-bottom: 10px; color: var(--primary); }
+
+    .owner-profile {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .owner-profile img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--primary);
+    }
+
+    .contact p { margin-bottom: 10px; }
+
+    footer {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p { font-size: 0.9rem; }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-wrap: wrap; gap: 15px; }
+      .owner-profile { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Optional Logo: replace src with your logo image file -->
+    <img src="logo.png" alt="AMP Innovations Ltd Logo" style="max-height:80px; margin-bottom:15px;" />
+    <h1>AMP Innovations Ltd</h1>
+    <p>Reliable Electrical Solutions</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#owner">Founder</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="about">
+      <h2>About Our Company</h2>
+      <p>
+        AMP Innovations Ltd is a forward‑thinking company focused on delivering
+        professional electrical, technology, and digital solutions. We are
+        committed to quality workmanship, innovation, and customer satisfaction.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="services">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service">
+          <h3>Electrical Installations</h3>
+          <p>Residential and commercial electrical wiring, repairs, and maintenance.</p>
+        </div>
+        <div class="service">
+          <h3>Generator Installation & Maintenance</h3>
+          <p>Professional generator installation, servicing, troubleshooting, and routine maintenance for homes and businesses.</p>
+        </div>
+        <div class="service">
+          <h3>Solar Systems Installation & Maintenance</h3>
+          <p>Solar panel installation, inverter setup, battery management, and ongoing solar system maintenance.</p>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="owner">
+    <div class="owner">
+      <h2>Company Founder</h2>
+      <div class="owner-profile">
+        <!-- Founder Photo: replace founder.jpg with the actual founder image file -->
+        <img src="founder.jpg" alt="Founder Photo" />
+        <div>
+          <h3>Joe Senior</h3>
+          <p>
+            Founder and Director of AMP Innovations Ltd. Passionate about
+            innovation, technology, and delivering reliable solutions that help
+            businesses grow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact Information</h2>
+      <p><strong>Email:</strong> karunyejoseph@gmail.com</p>
+      <p><strong>Phone:</strong> 0748 859 718</p>
+      <p><strong>Location:</strong> Kenya</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 AMP Innovations Ltd. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
